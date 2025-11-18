@@ -1,2 +1,3 @@
-# appneural-plugin-devutils
-@appneural/plugin-devutils Developer utility suite (regex, debugging, linting, parsing, code tools).
+# @appneural/plugin-devutils
+
+Part of the APPNEURAL plugin ecosystem. Provides Developer utilities for scaffolding and diagnostics. for @appneural/cli.
